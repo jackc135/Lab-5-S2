@@ -41,19 +41,29 @@
           <section aria-labelledby="form-heading">
             <form id="signup" aria-labelledby="form-heading">
               <h3 id="form-heading">Create your account</h3>
+
               <div class="form-group">
+                <label for="name">Full Name</label>
                 <input type="text" id="name" name="name" required autocomplete="name">
               </div>
+
               <div class="form-group">
+                <label for="sid">Student ID</label>
                 <input type="text" id="sid" name="sid" required autocomplete="username">
               </div>
+
               <div class="form-group">
+                <label for="email">Email Address</label>
                 <input type="email" id="email" name="email" required autocomplete="email">
               </div>
+
               <div class="form-group">
+                <label for="course">Course</label>
                 <input type="text" id="course" name="course">
               </div>
+
               <div class="form-group">
+                <label for="year">Year of Study</label>
                 <select id="year" name="year">
                   <option value="">Select year</option>
                   <option value="1">Year 1</option>
@@ -62,14 +72,17 @@
                   <option value="4">Year 4</option>
                 </select>
               </div>
+
               <div class="form-group">
                 <input type="checkbox" name="location" id="location">
-                <span>Share location for personalised campus recommendations (optional)</span>
+                <label for="location">Share location for personalised campus recommendations (optional)</label>
               </div>
+
               <div class="form-group">
                 <input type="checkbox" name="ai" id="ai">
-                <span>Enable AI recommendations based on my course and interests</span>
+                <label for="ai">Enable AI recommendations based on my course and interests</label>
               </div>
+
               <button type="submit">Create account</button>
             </form>
           </section>
@@ -110,7 +123,7 @@
             <p><a href="timetable.html">View full timetable</a></p>
           </section>
 
-          <section class="recommendations" aria-labelledby="rec-heading">
+          <section class="recommendations" aria-labelledby="rec-heading" aria-live="polite">
             <h3 id="rec-heading">Recommended for you</h3>
             <p>Based on your interests, we recommend: <a href="events.html">Coding Society Meetup</a>, <a href="events.html">Wellbeing Workshop</a>, and <a href="events.html">Library Orientation</a>.</p>
           </section>
@@ -119,11 +132,11 @@
         <aside class="sidebar" aria-labelledby="quicklinks-heading">
           <h3 id="quicklinks-heading">Quick links</h3>
           <ul>
-            <li>Your timetable</li>
-            <li>Events & societies</li>
-            <li>Profile & settings</li>
-            <li>Student support</li>
-            <li>Library</li>
+            <li><a href="Your timetable.html">TimeTable</a></li>
+            <li><a href="Events & societies.html">Events & societies</a></li>
+            <li><a href="Profile & settings.html">Profile & settings</a></li>
+            <li><a href="Student support.html">Student support</a></li>
+            <li><a href="Libary.html">Libary</a></li>
           </ul>
         </aside>
       </div>
